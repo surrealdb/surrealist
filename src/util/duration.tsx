@@ -3,6 +3,10 @@ export function surqlDurationToSeconds(duration: string): number {
 		return 0;
 	}
 
+	if (duration.endsWith("ms")) {
+		return Number(duration.slice(0, -2)) / 1_000;
+	}
+
 	const unit = duration[duration.length - 1];
 	const value = Number.parseInt(duration.slice(0, duration.length - 1), 10);
 
