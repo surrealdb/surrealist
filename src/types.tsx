@@ -301,6 +301,7 @@ export interface SurrealistCloudSettings {
 	urlAuthBase: string;
 	urlWebsiteBase: string;
 	urlSurrealApiBase: string;
+	urlServiceApiBase: string;
 }
 
 export interface SurrealistGtmSettings {

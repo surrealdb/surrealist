@@ -21,6 +21,19 @@ export function getApiBase() {
 	return isCustom && urlSurrealApiBase ? urlSurrealApiBase : DEFAULT_API_BASE;
 }
 
+const DEFAULT_SERVICE_API_BASE = "https://service-api.surrealdb.workers.dev";
+
+/**
+ * Base URL of service-api, which serves the website, docs search, config
+ * and analytics routes that used to live on the SurrealDB API
+ */
+export function getServiceApiBase() {
+	const { urlServiceApiBase } = useConfigStore.getState().settings.cloud;
+	const isCustom = featureFlags.get("cloud_endpoints") === "custom";
+
+	return isCustom && urlServiceApiBase ? urlServiceApiBase : DEFAULT_SERVICE_API_BASE;
+}
+
 export function getWebsiteBase() {
 	const { urlWebsiteBase } = useConfigStore.getState().settings.cloud;
 	const isCustom = featureFlags.get("website_base") === "custom";

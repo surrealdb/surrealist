@@ -106,6 +106,7 @@ export function createBaseSettings(): SurrealistSettings {
 			urlApiBase: "",
 			urlWebsiteBase: "https://surrealdb.com",
 			urlSurrealApiBase: "",
+			urlServiceApiBase: "",
 		},
 		gtm: {
 			origin: HOSTNAME,

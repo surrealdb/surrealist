@@ -746,6 +746,18 @@ export function useComputedPreferences(): PreferenceSection[] {
 						}),
 					},
 					{
+						id: "service-api-base",
+						name: "Service API base",
+						description: "The base URL for service-api (website, docs search, config)",
+						controller: new TextController({
+							placeholder: "https://service-api.surrealdb.workers.dev",
+							reader: (config) => config.settings.cloud.urlServiceApiBase,
+							writer: (config, value) => {
+								config.settings.cloud.urlServiceApiBase = value;
+							},
+						}),
+					},
+					{
 						id: "cloud-api-base",
 						name: "Cloud API base",
 						description: "The base URL for the cloud API",
