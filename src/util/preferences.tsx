@@ -750,7 +750,7 @@ export function useComputedPreferences(): PreferenceSection[] {
 						name: "Service API base",
 						description: "The base URL for service-api (website, docs search, config)",
 						controller: new TextController({
-							placeholder: "https://service-api.surrealdb.workers.dev",
+							placeholder: "https://service-api.surrealdb.com",
 							reader: (config) => config.settings.cloud.urlServiceApiBase,
 							writer: (config, value) => {
 								config.settings.cloud.urlServiceApiBase = value;

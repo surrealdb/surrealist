@@ -21,7 +21,7 @@ export function getApiBase() {
 	return isCustom && urlSurrealApiBase ? urlSurrealApiBase : DEFAULT_API_BASE;
 }
 
-const DEFAULT_SERVICE_API_BASE = "https://service-api.surrealdb.workers.dev";
+const DEFAULT_SERVICE_API_BASE = "https://service-api.surrealdb.com";
 
 /**
  * Base URL of service-api, which serves the website, docs search, config
